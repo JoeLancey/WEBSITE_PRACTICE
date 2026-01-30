@@ -1,5 +1,13 @@
-<h1 align="center">Hi!, I'm Joe Lance M. Odtohan</h1>
+<h1 align="center">Hi 👋, I'm Joe Lance M. Odtohan</h1>
 <h3 align="center">A passionate frontend developer from Philippines</h3>
+
+- 🔭 I’m currently working on **HTML CSS PROJECTS**
+
+- 🌱 I’m currently learning **BOOTSTAP JAVASCRIPT AND FRAMEWORKS**
+
+- 📫 How to reach me **joelanceodtohan@gmail.com**
+
+- ⚡ Fun fact **I am not so funny**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
